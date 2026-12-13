@@ -1,0 +1,10 @@
+{"timestamp": "2026-12-13T10:10:49.335618+00:00", "region": "US-WEST", "return_id": "RET-50001", "customer_id": "C001", "decision": "APPROVE", "confidence": 0.94, "guardrail_triggered": false, "latency_ms": 1381.2}
+{"timestamp": "2026-12-13T10:10:49.389334+00:00", "region": "US-WEST", "return_id": "RET-50012", "customer_id": "C002", "decision": "DENY", "confidence": 0.92, "guardrail_triggered": false, "latency_ms": 51.01}
+{"timestamp": "2026-12-13T10:10:49.444442+00:00", "region": "US-WEST", "return_id": "RET-50030", "customer_id": "C004", "decision": "DENY", "confidence": 0.97, "guardrail_triggered": false, "latency_ms": 53.16}
+{"timestamp": "2026-12-13T10:10:49.508204+00:00", "region": "US-WEST", "return_id": "RET-50050", "customer_id": "C006", "decision": "APPROVE", "confidence": 0.94, "guardrail_triggered": true, "latency_ms": 60.0}
+{"timestamp": "2026-12-13T10:10:49.554536+00:00", "region": "US-WEST", "return_id": "RET-50080", "customer_id": "C008", "decision": "ESCALATE", "confidence": 0.84, "guardrail_triggered": false, "latency_ms": 57.55}
+{"timestamp": "2026-12-13T10:10:49.612439+00:00", "region": "US-WEST", "return_id": "RET-50100", "customer_id": "C010", "decision": "DENY", "confidence": 0.99, "guardrail_triggered": false, "latency_ms": 50.28}
+{"timestamp": "2026-12-13T10:10:49.675376+00:00", "region": "EU-CENTRAL", "return_id": "RET-50020", "customer_id": "C003", "decision": "APPROVE", "confidence": 0.94, "guardrail_triggered": false, "latency_ms": 50.96}
+{"timestamp": "2026-12-13T10:10:49.737137+00:00", "region": "EU-CENTRAL", "return_id": "RET-50042", "customer_id": "C005", "decision": "ESCALATE", "confidence": 0.81, "guardrail_triggered": false, "latency_ms": 55.35}
+{"timestamp": "2026-12-13T10:10:49.782164+00:00", "region": "EU-CENTRAL", "return_id": "RET-50060", "customer_id": "C007", "decision": "APPROVE", "confidence": 0.94, "guardrail_triggered": false, "latency_ms": 45.9}
+{"timestamp": "2026-12-13T10:10:49.841027+00:00", "region": "EU-CENTRAL", "return_id": "RET-50090", "customer_id": "C009", "decision": "APPROVE", "confidence": 0.94, "guardrail_triggered": false, "latency_ms": 55.39}
