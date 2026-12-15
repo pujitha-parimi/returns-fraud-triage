@@ -102,7 +102,6 @@ returns-fraud-triage/
 ├── inspect_pending.py
 │
 ├── seed_database.sql
-├── returns_fraud_triage.db
 │
 ├── telemetry_metrics.jsonl
 │
