@@ -112,8 +112,7 @@ returns-fraud-triage/
 │
 ├── EVALUATION_REPORT.md
 ├── SECURITY_AND_IDENTITY_NOTE.md
-│
-└── .venv/
+
 ```
 
 ---
@@ -129,7 +128,7 @@ returns-fraud-triage/
 ### Step 1: Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/pujitha-parimi/returns-fraud-triage.git
 cd returns-fraud-triage
 ```
 
